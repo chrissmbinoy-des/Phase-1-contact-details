@@ -1,0 +1,6 @@
+Step 1:Start
+Step 2:Read an assign value for name
+Step 3:Read an assign value for contact number
+Step 4:Read an assign value for email
+Step 5:Display all of the details using print statement
+Step 6:Stop
